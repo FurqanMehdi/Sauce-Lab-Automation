@@ -1,0 +1,11 @@
+﻿<Users>
+	<User>
+		<Username>locked_out_user</Username>
+		<Password>secret_sauce</Password>
+	</User>
+
+	<User>
+		<Username>invalid_user</Username>
+		<Password>wrong_pass</Password>
+	</User>
+</Users>
